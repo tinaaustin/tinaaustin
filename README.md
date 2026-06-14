@@ -8,7 +8,7 @@ If you are teaching with or about AI, start here:
 
 - **UnBlooms overview and educator resources:** [ai-workshops](https://github.com/tinaaustin/ai-workshops)
 - **Writing on AI, education, and cognition:** [Tina's Substack](https://tinaaustin.substack.com/)
-- **UnBlooms book:** available on Amazon
+- **UnBlooms book:** available on Amazon https://a.co/d/02Bh78Ta
 
 ## What I Share Here
 
